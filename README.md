@@ -188,6 +188,7 @@ or see the individual talks here:*
 ## Libraries, Hooks, Utilities
 - [airflow-provider-shopsavvy](https://github.com/shopsavvy/airflow-provider-shopsavvy) - Apache Airflow provider package for [ShopSavvy](https://shopsavvy.com/) with operators, hooks, and sensors for product price data ETL pipelines.
 - [airflow-provider-unirate](https://github.com/UniRate-API/airflow-provider-unirate) - Apache Airflow provider package for [UniRateAPI](https://unirateapi.com/) with hooks, operators, and a rate-change sensor for real-time and historical currency exchange rates.
+- [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp) - Free zero-key MCP server for checking live status and active incidents across Snowflake, Databricks, MongoDB Atlas, Supabase, and Neon ([hosted](https://mcpstamp.com/free-servers/cloud-data-status-mcp/)).
 - [Domino](https://github.com/Tauffer-Consulting/domino) - Domino is an open source Graphical User Interface platform for creating data and Machine Learning workflows (DAGs) with no-code, visually intuitive drag-and-drop actions. It is also a standard for publishing and sharing your Python code so it can be automatically used by anyone, directly in the GUI.
 - [Airflow-Helper](https://github.com/xnuinside/airflow-helper) - setting up Airflow Variables, Connections, and Pools from a YAML configuration file.
 - [AirFly](https://github.com/ryanchao2012/airfly) - Auto generate Airflow's dag.py on the fly.
