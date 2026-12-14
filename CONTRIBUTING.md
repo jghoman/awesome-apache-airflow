@@ -16,7 +16,7 @@ Please ensure your pull request adheres to the following guidelines:
 - Use [title-casing](https://capitalizemytitle.com/) (AP style).
 - Use the following format: `- [Name](link) - Description.`
 - Pull requests are checked automatically with [awesome-lint](https://github.com/sindresorhus/awesome-lint) and a link checker. Please fix anything they report.
-- Link additions should be added to the bottom of the relevant category, with the exception of date ordered categories.
+- Add new links at the top of the relevant category, so fresher items are featured more prominently.
 - New categories or improvements to the existing categorization are welcome.
 - Check your spelling and grammar.
 - Make sure your text editor is set to remove trailing whitespace.
