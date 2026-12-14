@@ -265,6 +265,14 @@ or see the individual talks here:*
 - [Google Cloud Platform Public Datasets Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines) - Cloud-native, data pipeline architecture for onboarding datasets to the Google Cloud Public Datasets Program.
 - [deploy-airflow-on-ecs-fargate](https://github.com/hankehly/deploy-airflow-on-ecs-fargate) - Deploy to Amazon ECS Fargate. Demonstrates various features and configurations, such as autoscaling workers to zero, S3 remote logging and secret management.
 
+## Contributors
+
+Thanks to everyone who has contributed to this list!
+
+<a href="https://github.com/jghoman/awesome-apache-airflow/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=jghoman/awesome-apache-airflow" alt="awesome-apache-airflow contributors" />
+</a>
+
 ## License
 
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
