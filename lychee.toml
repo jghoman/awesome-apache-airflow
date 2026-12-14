@@ -6,8 +6,9 @@ exclude = [
   '^https://(www\.)?(twitter|x)\.com/',
 ]
 
-# 429 is rate limiting, not a dead link.
-accept = ["200..=299", "429"]
+# 403 is how bot-blocking sites (Medium, Lucid, Quizlet, ...) answer automated requests;
+# dead pages return 404/410. 429 is rate limiting. Neither means the link is dead.
+accept = ["200..=299", "403", "429"]
 
 max_retries = 3
 timeout = 30
