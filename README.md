@@ -21,14 +21,14 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Sample projects](#sample-projects)
 
 ## Vital links
-- [Source code](https://github.com/apache/airflow/) - Official repository, including [releases](https://github.com/apache/airflow/releases).
+- [Source code](https://github.com/apache/airflow/) ![Last commit](https://img.shields.io/github/last-commit/apache/airflow) - Official repository, including [releases](https://github.com/apache/airflow/releases).
 - [Documentation](https://airflow.apache.org/docs/) - Official documentation.
 - [@ApacheAirflow on Twitter](https://twitter.com/ApacheAirflow) - Official account for project news and announcements.
 
 ## Airflow deployment solutions
 - [Apache Airflow Multi-Tier Free Deployment on Azure](https://azure.microsoft.com/en-us/blog/bitnami-apache-airflow-multi-tier-now-available-in-azure-marketplace/) - A free Azure Resource Manager (ARM) template by Bitnami providing a one-click solution for Airflow deployment on Azure for production use-cases.
 - [Integrating Apache Airflow with Apache Ambari](https://medium.com/@mykolamykhalov/integrating-apache-airflow-with-apache-ambari-ccab2c90173) - Mykola Mykhalov walks through using [Apache Ambari](https://ambari.apache.org/) to configure and deploy an Airflow instance.
-- [Astronomer Platform](https://github.com/astronomerio/astronomer) - Apache Airflow as a Service on Kubernetes. For more information visit <https://www.astronomer.io>.
+- [Astronomer Platform](https://github.com/astronomerio/astronomer) ![Last commit](https://img.shields.io/github/last-commit/astronomerio/astronomer) - Apache Airflow as a Service on Kubernetes. For more information visit <https://www.astronomer.io>.
 - [Introducing KEDA for Airflow](https://www.astronomer.io/blog/the-keda-autoscaler/) - How to use KEDA scaler system to enable autoscaling of celery workers based on data stored in the Airflow metadata database.
 
 ## Introductions and tutorials
@@ -98,30 +98,30 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Airflow Breeze - Development and Test Environment for Apache Airflow](https://youtu.be/4MCTXq-oF68) - Screencast showing how to use Breeze environment by [Jarek Potiuk](https://github.com/potiuk).
 
 ## Libraries, Hooks, Utilities
-- [airflow-provider-shopsavvy](https://github.com/shopsavvy/airflow-provider-shopsavvy) - Apache Airflow provider package for [ShopSavvy](https://shopsavvy.com/) with operators, hooks, and sensors for product price data ETL pipelines.
-- [airflow-provider-unirate](https://github.com/UniRate-API/airflow-provider-unirate) - Apache Airflow provider package for [UniRateAPI](https://unirateapi.com/) with hooks, operators, and a rate-change sensor for real-time and historical currency exchange rates.
-- [Domino](https://github.com/Tauffer-Consulting/domino) - Open source Graphical User Interface platform for creating data and Machine Learning workflows (DAGs) with no-code, visually intuitive drag-and-drop actions. It is also a standard for publishing and sharing your Python code so it can be automatically used by anyone, directly in the GUI.
-- [Airflow-Helper](https://github.com/xnuinside/airflow-helper) - Sets up Airflow Variables, Connections, and Pools from a YAML configuration file.
-- [AirFly](https://github.com/ryanchao2012/airfly) - Auto generate Airflow's dag.py on the fly.
+- [airflow-provider-shopsavvy](https://github.com/shopsavvy/airflow-provider-shopsavvy) ![Last commit](https://img.shields.io/github/last-commit/shopsavvy/airflow-provider-shopsavvy) - Apache Airflow provider package for [ShopSavvy](https://shopsavvy.com/) with operators, hooks, and sensors for product price data ETL pipelines.
+- [airflow-provider-unirate](https://github.com/UniRate-API/airflow-provider-unirate) ![Last commit](https://img.shields.io/github/last-commit/UniRate-API/airflow-provider-unirate) - Apache Airflow provider package for [UniRateAPI](https://unirateapi.com/) with hooks, operators, and a rate-change sensor for real-time and historical currency exchange rates.
+- [Domino](https://github.com/Tauffer-Consulting/domino) ![Last commit](https://img.shields.io/github/last-commit/Tauffer-Consulting/domino) - Open source Graphical User Interface platform for creating data and Machine Learning workflows (DAGs) with no-code, visually intuitive drag-and-drop actions. It is also a standard for publishing and sharing your Python code so it can be automatically used by anyone, directly in the GUI.
+- [Airflow-Helper](https://github.com/xnuinside/airflow-helper) ![Last commit](https://img.shields.io/github/last-commit/xnuinside/airflow-helper) - Sets up Airflow Variables, Connections, and Pools from a YAML configuration file.
+- [AirFly](https://github.com/ryanchao2012/airfly) ![Last commit](https://img.shields.io/github/last-commit/ryanchao2012/airfly) - Auto generate Airflow's dag.py on the fly.
 - [Airflow Provider Registry](https://airflow.apache.org/registry/) - Official registry of Airflow provider packages, including operators, hooks, sensors, and more.
-- [airflow-maintenance-dags](https://github.com/teamclairvoyant/airflow-maintenance-dags) - Clairvoyant's repo of Airflow DAGs that operate on Airflow itself, clearing out various bits of the backing metadata store.
-- [dag-factory](https://github.com/ajbosco/dag-factory) - A library for dynamically generating Apache Airflow DAGs from YAML configuration files.
-- [whirl](https://github.com/godatadriven/whirl) - Fast iterative local development and testing of Apache Airflow workflows.
-- [airflow-code-editor](https://github.com/andreax79/airflow-code-editor) - A plugin for Apache Airflow that allows you to edit DAGs in browser.
-- [Oozie to Airflow](https://github.com/GoogleCloudPlatform/oozie-to-airflow) - A tool to easily convert between [Apache Oozie](http://oozie.apache.org/) workflows and Apache Airflow workflows.
-- [gusty](https://github.com/chriscardillo/gusty) - Create a DAG using any number of YAML, Python, Jupyter Notebook, or R Markdown files that represent individual tasks in the DAG. gusty also configures dependencies, DAGs, and TaskGroups, features support for your local operators, and more. A fully containerized demo is available [here](https://github.com/chriscardillo/gusty-demo).
+- [airflow-maintenance-dags](https://github.com/teamclairvoyant/airflow-maintenance-dags) ![Last commit](https://img.shields.io/github/last-commit/teamclairvoyant/airflow-maintenance-dags) - Clairvoyant's repo of Airflow DAGs that operate on Airflow itself, clearing out various bits of the backing metadata store.
+- [dag-factory](https://github.com/ajbosco/dag-factory) ![Last commit](https://img.shields.io/github/last-commit/ajbosco/dag-factory) - A library for dynamically generating Apache Airflow DAGs from YAML configuration files.
+- [whirl](https://github.com/godatadriven/whirl) ![Last commit](https://img.shields.io/github/last-commit/godatadriven/whirl) - Fast iterative local development and testing of Apache Airflow workflows.
+- [airflow-code-editor](https://github.com/andreax79/airflow-code-editor) ![Last commit](https://img.shields.io/github/last-commit/andreax79/airflow-code-editor) - A plugin for Apache Airflow that allows you to edit DAGs in browser.
+- [Oozie to Airflow](https://github.com/GoogleCloudPlatform/oozie-to-airflow) ![Last commit](https://img.shields.io/github/last-commit/GoogleCloudPlatform/oozie-to-airflow) - A tool to easily convert between [Apache Oozie](http://oozie.apache.org/) workflows and Apache Airflow workflows.
+- [gusty](https://github.com/chriscardillo/gusty) ![Last commit](https://img.shields.io/github/last-commit/chriscardillo/gusty) - Create a DAG using any number of YAML, Python, Jupyter Notebook, or R Markdown files that represent individual tasks in the DAG. gusty also configures dependencies, DAGs, and TaskGroups, features support for your local operators, and more. A fully containerized demo is available [here](https://github.com/chriscardillo/gusty-demo).
 - [Meltano](https://www.meltano.com) - Open source, self-hosted, CLI-first, debuggable, and extensible ELT tool that embraces [Singer](https://www.singer.io) for extraction and loading, leverages [dbt](https://www.getdbt.com) for transformation, and [integrates with Airflow for orchestration](https://meltano.com/#orchestration).
-- [ingestr](https://github.com/bruin-data/ingestr) - CLI tool to copy data between any source and destination with a single command. Use with BashOperator to load data from 50+ sources (PostgreSQL, MongoDB, Salesforce, etc.) into your warehouse.
-- [Bruin](https://github.com/bruin-data/bruin) - Data ingestion and transformation layer with SQL and Python support. Ingests from 50+ sources (like Airbyte/Fivetran) and transforms (like dbt). Can be triggered from Airflow DAGs or run standalone. Includes built-in data quality checks.
-- [Airflow Vars](https://github.com/omerzamir/airflow-vars) - A CLI for variables management, created for CD-Pipelines in order to allow robust and safe variables management.
-- [airflow-priority](https://github.com/airflow-laminar/airflow-priority) - Priority Tags (P1, P2, etc) for Airflow DAGs with automated alerting to Datadog, New Relic, Slack, Discord, and more.
-- [airflow-config](https://github.com/airflow-laminar/airflow-config) - [Pydantic](https://pydantic.dev) / [Hydra](https://hydra.cc) based configuration system for DAG and Task arguments.
-- [airflow-supervisor](https://github.com/airflow-laminar/airflow-supervisor) - Easy-to-use [supervisor](http://supervisord.org) integration for long running or "always on" DAGs.
-- [dlt](https://github.com/dlt-hub/dlt) - [data load tool](https://dlthub.com/) is an open-source Python library for building data pipelines with schema inference and incremental loading. Includes an [Airflow helper](https://dlthub.com/docs/walkthroughs/deploy-a-pipeline/deploy-with-airflow-composer) to convert dlt pipelines into Airflow DAGs/TaskGroups.
-- [airflow-provider-darkmoon](https://github.com/ASCIT31/airflow-provider-darkmoon) - Apache Airflow provider package for [Darkmoon](https://github.com/ASCIT31/Dark-Moon), an autonomous AI penetration testing platform, with a hook, operators and a sensor to start a pentest campaign from a DAG, wait for it and gate the pipeline on finding severity; requires a self-hosted Darkmoon Pro dashboard API.
-- [SWFactory](https://github.com/zozo123/ariflow-swfactory) - Software factory that uses Airflow as the lifecycle scheduler for coding agents, turning GitHub issues into tested, reviewed pull requests with human approval gates and retained evidence.
-- [Airflow Logs Cleanup](https://github.com/ysskrishna/airflow-logs-cleanup) - Script and Airflow DAG that delete old log files and empty directories to free disk space.
-- [Dagwick](https://github.com/dagwick/dagwick) - Airflow 3 plugin and CLI that grades each DAG from A to F on reliability, scheduling, ownership, performance, observability and security checks, with a suggested fix for every failed check.
+- [ingestr](https://github.com/bruin-data/ingestr) ![Last commit](https://img.shields.io/github/last-commit/bruin-data/ingestr) - CLI tool to copy data between any source and destination with a single command. Use with BashOperator to load data from 50+ sources (PostgreSQL, MongoDB, Salesforce, etc.) into your warehouse.
+- [Bruin](https://github.com/bruin-data/bruin) ![Last commit](https://img.shields.io/github/last-commit/bruin-data/bruin) - Data ingestion and transformation layer with SQL and Python support. Ingests from 50+ sources (like Airbyte/Fivetran) and transforms (like dbt). Can be triggered from Airflow DAGs or run standalone. Includes built-in data quality checks.
+- [Airflow Vars](https://github.com/omerzamir/airflow-vars) ![Last commit](https://img.shields.io/github/last-commit/omerzamir/airflow-vars) - A CLI for variables management, created for CD-Pipelines in order to allow robust and safe variables management.
+- [airflow-priority](https://github.com/airflow-laminar/airflow-priority) ![Last commit](https://img.shields.io/github/last-commit/airflow-laminar/airflow-priority) - Priority Tags (P1, P2, etc) for Airflow DAGs with automated alerting to Datadog, New Relic, Slack, Discord, and more.
+- [airflow-config](https://github.com/airflow-laminar/airflow-config) ![Last commit](https://img.shields.io/github/last-commit/airflow-laminar/airflow-config) - [Pydantic](https://pydantic.dev) / [Hydra](https://hydra.cc) based configuration system for DAG and Task arguments.
+- [airflow-supervisor](https://github.com/airflow-laminar/airflow-supervisor) ![Last commit](https://img.shields.io/github/last-commit/airflow-laminar/airflow-supervisor) - Easy-to-use [supervisor](http://supervisord.org) integration for long running or "always on" DAGs.
+- [dlt](https://github.com/dlt-hub/dlt) ![Last commit](https://img.shields.io/github/last-commit/dlt-hub/dlt) - Open-source Python library ([data load tool](https://dlthub.com/)) for building data pipelines with schema inference and incremental loading. Includes an [Airflow helper](https://dlthub.com/docs/walkthroughs/deploy-a-pipeline/deploy-with-airflow-composer) to convert dlt pipelines into Airflow DAGs/TaskGroups.
+- [airflow-provider-darkmoon](https://github.com/ASCIT31/airflow-provider-darkmoon) ![Last commit](https://img.shields.io/github/last-commit/ASCIT31/airflow-provider-darkmoon) - Apache Airflow provider package for [Darkmoon](https://github.com/ASCIT31/Dark-Moon), an autonomous AI penetration testing platform, with a hook, operators and a sensor to start a pentest campaign from a DAG, wait for it and gate the pipeline on finding severity; requires a self-hosted Darkmoon Pro dashboard API.
+- [SWFactory](https://github.com/zozo123/ariflow-swfactory) ![Last commit](https://img.shields.io/github/last-commit/zozo123/ariflow-swfactory) - Software factory that uses Airflow as the lifecycle scheduler for coding agents, turning GitHub issues into tested, reviewed pull requests with human approval gates and retained evidence.
+- [Airflow Logs Cleanup](https://github.com/ysskrishna/airflow-logs-cleanup) ![Last commit](https://img.shields.io/github/last-commit/ysskrishna/airflow-logs-cleanup) - Script and Airflow DAG that delete old log files and empty directories to free disk space.
+- [Dagwick](https://github.com/dagwick/dagwick) ![Last commit](https://img.shields.io/github/last-commit/dagwick/dagwick) - Airflow 3 plugin and CLI that grades each DAG from A to F on reliability, scheduling, ownership, performance, observability and security checks, with a suggested fix for every failed check.
 
 ## Meetups
 - [Amsterdam Apache Airflow Meetup](https://www.meetup.com/Amsterdam-Airflow-meetup)
@@ -159,7 +159,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 
 ## Sample projects
 
-- [Google Cloud Platform Public Datasets Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines) - Cloud-native, data pipeline architecture for onboarding datasets to the Google Cloud Public Datasets Program.
+- [Google Cloud Platform Public Datasets Pipelines](https://github.com/GoogleCloudPlatform/public-datasets-pipelines) ![Last commit](https://img.shields.io/github/last-commit/GoogleCloudPlatform/public-datasets-pipelines) - Cloud-native, data pipeline architecture for onboarding datasets to the Google Cloud Public Datasets Program.
 
 ## Contributing
 
