@@ -40,7 +40,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Get started with Airflow + Google Cloud Platform + Docker](https://medium.com/@junjiejiang94/get-started-with-airflow-google-cloud-platform-docker-a21c46e0f797) - Step-by-step introduction by [Jayce Jiang](https://medium.com/@junjiejiang94).
 - [Apache Airflow for Data Engineers](https://datadank.com/airflow/) - Free 10-lesson course on Airflow 3, from a first DAG to production: TaskFlow, scheduling and timetables, retries, sensors, XCom, executors, testing and CI/CD, plus 50 interview questions.
 - [Apache Airflow course on The Work Gym](https://theworkgym.com/airflow/) - Write Dags in a browser workspace (TaskFlow, scheduling, XCom, sensors) with each task checked; first unit free.
-- [Apache Airflow 3.4.0 Docker Compose Architecture Diagram](https://app.iceshore.ai/en/design/d99356af53bcf424a53.86536934/) - Unofficial interactive diagram of the "Running Airflow in Docker" setup (API server, scheduler, Dag processor, Celery worker, triggerer, PostgreSQL, Redis), with 23 use cases traced call by call.
+- [Apache Airflow Docker Compose Architecture Diagram](https://app.iceshore.ai/en/design/d99356af53bcf424a53.86536934/) - Interactive diagram of the "Running Airflow in Docker" setup (API server, scheduler, Dag processor, Celery worker, triggerer, PostgreSQL, Redis), with each use case traced call by call.
 - [Apache Airflow Tutorial: A Daily Sales Report Dag](https://ynteractive.com/content/apache-airflow-daily-sales-report-dag-tutorial) - Free 8-step beginner walkthrough built from the Airflow 3 docs: start Airflow with `airflow standalone`, write a TaskFlow Dag that totals a daily sales CSV by store, trigger it and read the task logs in Grid View.
 
 ## Best practices, lessons learned and cool use cases
@@ -98,6 +98,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Airflow Breeze - Development and Test Environment for Apache Airflow](https://youtu.be/4MCTXq-oF68) - Screencast showing how to use Breeze environment by [Jarek Potiuk](https://github.com/potiuk).
 
 ## Libraries, Hooks, Utilities
+- [astronomer-cosmos](https://github.com/astronomer/astronomer-cosmos) - Run dbt Core projects as Apache Airflow DAGs and TaskGroups, rendering each dbt model as an Airflow task. ![Last commit](https://img.shields.io/github/last-commit/astronomer/astronomer-cosmos.svg)
 - [Windzak](https://windzak.com) - Mobile app for iOS and Android to monitor and manage Apache Airflow 3: view DAG runs, read task logs, trigger runs and retry failed tasks. Free for one deployment, with a paid Pro subscription.
 - [airflow-provider-shopsavvy](https://github.com/shopsavvy/airflow-provider-shopsavvy) ![Last commit](https://img.shields.io/github/last-commit/shopsavvy/airflow-provider-shopsavvy) - Apache Airflow provider package for [ShopSavvy](https://shopsavvy.com/) with operators, hooks, and sensors for product price data ETL pipelines.
 - [airflow-provider-unirate](https://github.com/UniRate-API/airflow-provider-unirate) ![Last commit](https://img.shields.io/github/last-commit/UniRate-API/airflow-provider-unirate) - Apache Airflow provider package for [UniRateAPI](https://unirateapi.com/) with hooks, operators, and a rate-change sensor for real-time and historical currency exchange rates.
