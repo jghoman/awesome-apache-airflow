@@ -23,6 +23,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 ## Vital links
 - [Source code](https://github.com/apache/airflow/) ![Last commit](https://img.shields.io/github/last-commit/apache/airflow) - Official repository, including [releases](https://github.com/apache/airflow/releases).
 - [Documentation](https://airflow.apache.org/docs/) - Official documentation.
+- [@airflow.apache.org on Bluesky](https://bsky.app/profile/airflow.apache.org) - Official account for project news and announcements.
 - [@ApacheAirflow on Twitter](https://twitter.com/ApacheAirflow) - Official account for project news and announcements.
 
 ## Airflow deployment solutions
