@@ -28,7 +28,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 ## Airflow deployment solutions
 - [Apache Airflow Multi-Tier Free Deployment on Azure](https://azure.microsoft.com/en-us/blog/bitnami-apache-airflow-multi-tier-now-available-in-azure-marketplace/) - A free Azure Resource Manager (ARM) template by Bitnami providing a one-click solution for Airflow deployment on Azure for production use-cases.
 - [Integrating Apache Airflow with Apache Ambari](https://medium.com/@mykolamykhalov/integrating-apache-airflow-with-apache-ambari-ccab2c90173) - Mykola Mykhalov walks through using [Apache Ambari](https://ambari.apache.org/) to configure and deploy an Airflow instance.
-- [Astronomer Platform](https://www.astronomer.io) - Apache Airflow as a Service on Kubernetes.
+- [Astronomer Platform](https://www.astronomer.io/product/) - Apache Airflow as a Service on Kubernetes.
 - [Introducing KEDA for Airflow](https://www.astronomer.io/blog/the-keda-autoscaler/) - How to use KEDA scaler system to enable autoscaling of celery workers based on data stored in the Airflow metadata database.
 
 ## Introductions and tutorials
