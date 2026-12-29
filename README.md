@@ -130,16 +130,14 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Dagwick](https://github.com/dagwick/dagwick) ![Last commit](https://img.shields.io/github/last-commit/dagwick/dagwick) - Airflow 3 plugin and CLI that grades each DAG from A to F on reliability, scheduling, ownership, performance, observability and security checks, with a suggested fix for every failed check.
 
 ## Meetups
-- [Amsterdam Apache Airflow Meetup](https://www.meetup.com/Amsterdam-Airflow-meetup)
+- [Australia Apache Airflow Meetup](https://www.meetup.com/Melbourne-Apache-Airflow-Meetup/)
 - [Bangalore Apache Airflow Meetup](https://www.meetup.com/Bangalore-Apache-Airflow-Meetup/)
 - [Bay Area Apache Airflow Meetup](https://www.meetup.com/Bay-Area-Apache-Airflow-Incubating-Meetup)
 - [London Apache Airflow Meetup](https://www.meetup.com/London-Apache-Airflow-Meetup/)
-- [Melbourne Apache Airflow Meetup](https://www.meetup.com/Melbourne-Apache-Airflow-Meetup/)
 - [New York City Apache Airflow Meetup](https://www.meetup.com/NYC-Apache-Airflow-Meetup/)
 - [Paris Apache Airflow Meetup](https://www.meetup.com/Paris-Apache-Airflow-Meetup/)
 - [Portland Apache Airflow Meetup](https://www.meetup.com/Portland-Apache-Airflow-Meetup/)
 - [Tokyo Apache Airflow Meetup](https://www.meetup.com/Tokyo-Apache-Airflow-incubating-Meetup/)
-- [Warsaw Apache Airflow Meetup](https://www.meetup.com/Warsaw-Airflow-Meetup)
 
 ## Commercial Airflow-as-a-service providers
 - [Google Cloud Composer](https://cloud.google.com/composer/) - A managed service built atop Google Cloud and Airflow.
