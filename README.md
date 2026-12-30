@@ -100,6 +100,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Airflow Breeze - Development and Test Environment for Apache Airflow](https://youtu.be/4MCTXq-oF68) - Screencast showing how to use Breeze environment by [Jarek Potiuk](https://github.com/potiuk).
 
 ## Libraries, Hooks, Utilities
+- [airflow-provider-automatio](https://github.com/automatio-co/airflow-provider-automatio) ![Last commit](https://img.shields.io/github/last-commit/automatio-co/airflow-provider-automatio) - Apache Airflow provider package for [Automatio](https://automatio.ai) with a hook and operators to run AI agent tasks, search the web and read pages from a DAG.
 - [airflow-exporter](https://github.com/epoch8/airflow-exporter) ![Last commit](https://img.shields.io/github/last-commit/epoch8/airflow-exporter) - Plugin that exposes DAG and task metrics, such as run status and duration, to a Prometheus-compatible endpoint; version 2.x supports Airflow 3.
 - [airflow-provider-grades](https://github.com/smart-sites/airflow-provider-grades) - Provider for Grades.com reviews: a hook, operators and a sensor to load customer reviews and rating totals from Google and other review sites into Airflow pipelines.
 - [Kovallent](https://github.com/kovallent/kovallent) - Lets a coding agent audit Airflow DAG code through its local MCP server, kov mcp, checking for missing required parameters, hardcoded credentials and infrastructure pinned to one environment; kov mcp is not a sandbox, and the pull request passes only when Kovallent exits 0 in CI.
