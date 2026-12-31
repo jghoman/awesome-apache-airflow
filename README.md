@@ -33,6 +33,7 @@ Platform to programmatically author, schedule, and monitor workflows.
 - [Introducing KEDA for Airflow](https://www.astronomer.io/blog/the-keda-autoscaler/) - How to use KEDA scaler system to enable autoscaling of celery workers based on data stored in the Airflow metadata database.
 
 ## Introductions and tutorials
+- [How to Build a Guardrailed AI Agent That Fixes a Broken Airflow Pipeline](https://medium.com/ai-in-plain-english/how-to-build-a-guardrailed-ai-agent-that-fixes-broken-airflow-pipeline-575749e75771) - [Shrividya Hegde](https://www.linkedin.com/in/shrividya-hegde-shri-91562365/) explains how to implement a guardrailed AI agent that self-heals broken Airflow pipelines.
 - [Check Email Lists in Apache Airflow](https://email-validation.org/docs/guides/airflow/) - Shows a four-step Dag for uploading a list, starting a validation job, waiting and downloading results, with retry behavior, a credit cap and test addresses.
 - [Apache Airflow Zero to Hero — 37-part tutorial series](https://thecodeforge.io/devops/airflow-introduction/) - Free 37-article series covering Airflow 3.x from first install to production (DAGs, TaskFlow API, sensors, Celery/Kubernetes executors, monitoring, CI/CD). Each guide opens with a real production incident and includes runnable code.
 - [Apache Airflow Monitoring Metrics](https://youtu.be/xyeR_uFhnD4) - A two-part series by maxcotec on how you can utilize existing Airflow statsd metrics to monitor your airflow deployment on Grafana dashboard via Prometheus. Also learn how to create custom metrics.
